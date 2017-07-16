@@ -1,6 +1,6 @@
 # Raspberry pi as Jtag adapter
 
-## Installing Openocd on raspberry pi (raspbian os):
+### Installing Openocd on raspberry pi (raspbian os):
 
 ```
 sudo apt-get install git autoconf libtool make pkg-config libusb-1.0-0 libusb-1.0-0-dev telnet
@@ -11,7 +11,8 @@ cd openocd/
 make -j4
 sudo make install
 ```
-## Jtag Pin Out
+### Jtag Pin Out
+
 | Func  | GPIO | PIN# |
 | ------------- | ------------- | ------------- |
 | TCK  | GPIO11  | 23 |
