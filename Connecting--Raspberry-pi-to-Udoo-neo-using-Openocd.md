@@ -23,5 +23,15 @@ sudo make install
 | TRST  | GPIO7 | 26 |
 | GND  | GND  | 20 |
 
+# Udoo neo as target
+### Jtag Pin In
+| Func  | PIN# |
+| ------------- | ------------- |
+| GND  | 2 |
+| NRST  | 3 |
+| TCK  | 4 |
+| TDI  | 5 |
+| TMS  | 6 |
+| TD0  | 8 |
 
 ![alt text](https://github.com/rohiniNarasipur/Jtag/blob/master/IMAG2821.jpg "Jtag")
