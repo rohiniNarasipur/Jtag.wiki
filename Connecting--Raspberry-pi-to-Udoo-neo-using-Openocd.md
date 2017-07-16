@@ -11,5 +11,16 @@ cd openocd/
 make -j4
 sudo make install
 ```
+## Jtag Pin Out
+| Func  | GPIO | PIN# |
+| ------------- | ------------- | ------------- |
+| TCK  | GPIO11  | 23 |
+| TMS  | GPIO25  | 22 |
+| TDI  | GPIO10  | 19 |
+| TD0  | GPIO9   | 21 |
+| SRST  | GPIO18  | 12 |
+| TRST  | GPIO7 | 26 |
+| GND  | GND  | 20 |
+
 
 ![alt text](https://github.com/rohiniNarasipur/Jtag/blob/master/IMAG2821.jpg "Jtag")
