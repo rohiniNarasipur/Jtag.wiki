@@ -36,7 +36,14 @@ sudo make install
 
 ![alt text](https://github.com/rohiniNarasipur/Jtag/blob/master/IMAG2821.jpg "Jtag")
 
-### Openocd command
+### Commands to be run on raspberry pi
+Open an openocd session in one terminal
 ```
 openocd -f rapsberry.txt -f imx6cortexa9.cfg
+```
+Open gdb session in another terminal
+```
+gdb-multiarch
+set arch arm
+target remote :3333
 ```
