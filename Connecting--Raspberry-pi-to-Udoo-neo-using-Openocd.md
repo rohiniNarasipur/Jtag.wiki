@@ -35,3 +35,8 @@ sudo make install
 | TD0  | 8 |
 
 ![alt text](https://github.com/rohiniNarasipur/Jtag/blob/master/IMAG2821.jpg "Jtag")
+
+### Openocd command
+```
+openocd -f rapsberry.txt -f imx6cortexa9.cfg
+```
