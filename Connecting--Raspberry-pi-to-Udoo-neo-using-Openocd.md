@@ -46,4 +46,7 @@ Open gdb session in another terminal
 gdb-multiarch
 set arch arm
 target remote :3333
+Ctrl+c
+c 
+Ctrl+c
 ```
