@@ -50,3 +50,7 @@ Ctrl+c
 c 
 Ctrl+c
 ```
+### Opening an Udoo Neo terminal
+```
+minicom -w
+```
