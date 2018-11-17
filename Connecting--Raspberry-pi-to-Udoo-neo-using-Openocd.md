@@ -54,3 +54,8 @@ Ctrl+c
 ```
 minicom -w
 ```
+## Find the address of the generic_permission function
+`cat /proc/kallsyms | grep -i generic_permission`
+
+## See the function implementation starting from the address up to 70 lines
+`x/70i 0x800e2a90`
